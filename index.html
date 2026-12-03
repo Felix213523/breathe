@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Интерактивный сайт о борьбе со стрессом: тесты, дыхательные техники, чек-листы привычек">
+    <meta name="theme-color" content="#2d6a4f">
+
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=()">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src 'self';">
+
+    <title>Стресс под контролем — территория осознанности</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+        <header>
+        <nav aria-label="Главная навигация">
+            <div class="logo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M12 2C8 6 6 10 6 14a6 6 0 0012 0c0-4-2-8-6-12z"/>
+                </svg>
+                <span>Стресс под контролем</span>
+            </div>
+            <button class="burger" aria-label="Меню" aria-expanded="false">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">О стрессе</a></li>
+                <li><a href="#quiz">Тест</a></li>
+                <li><a href="#breathing">Дыхание</a></li>
+                <li><a href="#techniques">Техники</a></li>
+                <li><a href="#checklist">Привычки</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" aria-label="Приветствие">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Стресс под контролем</h1>
+                    <p>Интерактивный помощник для молодёжи: узнай свой уровень стресса, освой техники дыхания и выстрой здоровые привычки.</p>
+                    <a href="#quiz" class="btn">Пройти тест</a>
+                </div>
+            </div>
+            <svg class="hero-decor" viewBox="0 0 200 200" aria-hidden="true">
+                <defs>
+                    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#52b788"/>
+                        <stop offset="100%" stop-color="#2d6a4f"/>
+                    </linearGradient>
+                </defs>
+                <path fill="url(#leafGrad)" d="M100,20 Q140,60 160,100 Q140,140 100,180 Q60,140 40,100 Q60,60 100,20 Z"/>
+                <path fill="none" stroke="#fff" stroke-width="2" opacity="0.5" d="M100,20 L100,180 M60,100 L140,100"/>
+            </svg>
+        </section>
+
+        <section id="about" aria-labelledby="about-title">
+            <div class="container">
+                <h2 class="section-title" id="about-title">Как распознать стресс?</h2>
+                <p class="section-subtitle">Первый шаг к контролю — осознание симптомов</p>
+
+                <div class="symptoms-grid">
+                    <article class="symptom-card">
+                        <div class="symptom-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
+                        </div>
+                        <h3>Эмоции</h3>
+                        <p>Раздражительность, тревога, апатия, ощущение «на пределе».</p>
+                    </article>
+                    <article class="symptom-card">
+                        <div class="symptom-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2M12 11a4 4 0 100-8 4 4 0 000 8z"/></svg>
+                        </div>
+                        <h3>Тело</h3>
+                        <p>Головные боли, напряжение в плечах, бессонница, учащённое сердцебиение.</p>
+                    </article>
+                    <article class="symptom-card">
+                        <div class="symptom-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+                        </div>
+                        <h3>Мышление</h3>
+                        <p>Рассеянность, забывчивость, навязчивые мысли, трудности с решениями.</p>
+                    </article>
+                    <article class="symptom-card">
+                        <div class="symptom-icon">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+                        </div>
+                        <h3>Поведение</h3>
+                        <p>Переедание или отказ от еды, прокрастинация, изоляция от друзей.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="quiz" class="section-alt" aria-labelledby="quiz-title">
+            <div class="container">
+                <h2 class="section-title" id="quiz-title">Тест: уровень стресса</h2>
+                <p class="section-subtitle">Ответь на 5 вопросов и узнай, как ты справляешься с напряжением</p>
+
+                <div class="quiz-container" id="quizContainer">
+                    <div class="quiz-progress">
+                        <div class="quiz-progress-bar" id="progressBar"></div>
+                    </div>
+                    <div id="quizContent"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="breathing" class="breathing-section" aria-labelledby="breath-title">
+            <div class="container">
+                <h2 class="section-title" id="breath-title">Дыхательное упражнение 4-7-8</h2>
+                <p class="section-subtitle">Следуй за кругом: вдох → задержка → выдох</p>
+
+                <div class="breathing-container">
+                    <div class="breath-circle" id="breathCircle" aria-live="polite">Готов?</div>
+                    <div class="breath-controls">
+                        <button class="btn" id="breathStart">Начать</button>
+                        <button class="btn btn-secondary" id="breathStop" disabled>Стоп</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="techniques" aria-labelledby="tech-title">
+            <div class="container">
+                <h2 class="section-title" id="tech-title">Техники самопомощи</h2>
+                <p class="section-subtitle">Нажми на карточку, чтобы узнать подробности</p>
+
+                <div class="techniques-grid">
+                    <div class="flip-card" tabindex="0" role="button" aria-label="Техника заземления 5-4-3-2-1">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                                <h3>5-4-3-2-1</h3>
+                                <span class="flip-hint">Нажми →</span>
+                            </div>
+                            <div class="flip-card-back">
+                                <p>Найди: <b>5</b> вещей, которые видишь; <b>4</b> — которые можешь потрогать; <b>3</b> — которые слышишь; <b>2</b> — которые чувствуешь по запаху; <b>1</b> — которую можешь попробовать на вкус.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card" tabindex="0" role="button" aria-label="Техника прогрессивной релаксации">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+                                <h3>Прогрессивная релаксация</h3>
+                                <span class="flip-hint">Нажми →</span>
+                            </div>
+                            <div class="flip-card-back">
+                                <p>Последовательно напрягай и расслабляй мышцы — от стоп до лица. Напряжение 5 сек, расслабление 10 сек.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card" tabindex="0" role="button" aria-label="Техника дневника">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+                                <h3>Дневник эмоций</h3>
+                                <span class="flip-hint">Нажми →</span>
+                            </div>
+                            <div class="flip-card-back">
+                                <p>Каждый вечер записывай 3 события дня и свои чувства к ним. Это снижает тревогу на 30% за 2 недели.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flip-card" tabindex="0" role="button" aria-label="Техника цифрового детокса">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12" y2="18"/></svg>
+                                <h3>Цифровой детокс</h3>
+                                <span class="flip-hint">Нажми →</span>
+                            </div>
+                            <div class="flip-card-back">
+                                <p>За 1 час до сна — без экрана. Уведомления соцсетей — отключены. 1 день в неделю — полный офлайн.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="checklist" class="section-alt" aria-labelledby="check-title">
+            <div class="container">
+                <h2 class="section-title" id="check-title">Чек-лист на сегодня</h2>
+                <p class="section-subtitle">Маленькие шаги — большие перемены (прогресс сохраняется)</p>
+
+                <div class="checklist" id="checklist">
+                    <div class="checklist-item">
+                        <input type="checkbox" id="c1">
+                        <label for="c1">Выпить стакан воды сразу после пробуждения</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="c2">
+                        <label for="c2">Сделать 10-минутную прогулку на свежем воздухе</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="c3">
+                        <label for="c3">Выполнить дыхательное упражнение</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="c4">
+                        <label for="c4">30 минут без телефона подряд</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="c5">
+                        <label for="c5">Лечь спать до 23:00</label>
+                    </div>
+                    <div class="checklist-progress" id="checklistProgress">Выполнено: 0 / 5</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <h2 class="section-title" id="contact-title">Нужна поддержка?</h2>
+                <p class="section-subtitle">Оставь сообщение — мы подберём ресурсы именно для тебя</p>
+
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">Имя</label>
+                        <input type="text" id="name" name="name" required minlength="2" autocomplete="name">
+                        <span class="form-error">Укажи имя (минимум 2 символа)</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required autocomplete="email">
+                        <span class="form-error">Введи корректный email</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" required minlength="10"></textarea>
+                        <span class="form-error">Минимум 10 символов</span>
+                    </div>
+                    <button type="submit" class="btn">Отправить</button>
+                    <div class="form-success" id="formSuccess">✓ Спасибо! Мы свяжемся с тобой в ближайшее время.</div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><strong>Стресс под контролем</strong> © 2026</p>
+            <p>Телефон доверия: <a href="tel:88002000122">8-800-2000-122</a> (бесплатно по РФ)</p>
+            <p><a href="privacy.html">Политика конфиденциальности</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
